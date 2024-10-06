@@ -1,0 +1,18 @@
+**Título**:  
+Reparto de roles  
+**Fecha**:  
+6/10/2024  
+**Faltas de asistencia**:  
+Ninguna  
+**Detalles sobre la reunión**:  
+Realizamos una llamada con los 6 integrantes del equipo. Primero charlamos un rato para conocernos mejor, y después hicimos el reparto de roles según las especialidades y preferencias de cada uno.  
+Los roles quedaron definidos tal que:  
+- _Expertos en GitHub_: Alejandro Róspide, Raúl Santiago  
+- _Expertos en Maven_: Samuel Rodero, Alejandro Rodríguez  
+- _Secretario_: Kevin Ruedas  
+- _Presidente_: Jaime Sesmero  
+Después también aprovechamos para fijar un horario para las próximas reuniones y para darle una lectura rápida al enunciado de la práctica.  
+**Ruegos y preguntas**:  
+- ¿Las tareas pueden ser solapables o no solapables, según nuestro criterio?  
+**Realización de nuevos compromisos**:  
+Para la siguiente reunión, los expertos en GitHub deben haberse encargado de enlazar el repositorio con el entorno Eclipse y explicarlo a los demás compañeros. Además, todos los integrantes deben analizar a fondo el enunciado de la práctica para buscar posibles dudas que sean de vital importancia, para resolverlas cuanto antes, así como capturar requisitos y restricciones sobre el trabajo a realizar.
