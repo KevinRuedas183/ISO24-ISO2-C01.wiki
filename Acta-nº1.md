@@ -9,9 +9,9 @@ Realizamos una llamada con los 6 integrantes del equipo. Primero charlamos un ra
 Los roles quedaron definidos tal que:  
 - _Expertos en GitHub_: Alejandro Róspide, Raúl Santiago  
 - _Expertos en Maven_: Samuel Rodero, Alejandro Rodríguez  
-- _Secretario_: Kevin Ruedas  
-- _Presidente_: Jaime Sesmero  
-Después también aprovechamos para fijar un horario para las próximas reuniones y para darle una lectura rápida al enunciado de la práctica.  
+- _Secretario_: Jaime Sesmero  
+- _Coordinador_: Kevin Ruedas  
+Después también aprovechamos para fijar un horario para las próximas reuniones (sábados por la mañana) y para darle una lectura rápida al enunciado de la práctica.  
 **Ruegos y preguntas**:  
 - ¿Las tareas pueden ser solapables o no solapables, según nuestro criterio?  
 **Realización de nuevos compromisos**:  
