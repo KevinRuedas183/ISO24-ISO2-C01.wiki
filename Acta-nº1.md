@@ -15,4 +15,9 @@ Después también aprovechamos para fijar un horario para las próximas reunione
 **Ruegos y preguntas**:  
 - ¿Las tareas pueden ser solapables o no solapables, según nuestro criterio?  
 **Realización de nuevos compromisos**:  
-Para la siguiente reunión, los expertos en GitHub deben haberse encargado de enlazar el repositorio con el entorno Eclipse y explicarlo a los demás compañeros. Además, todos los integrantes deben analizar a fondo el enunciado de la práctica para buscar posibles dudas que sean de vital importancia, para resolverlas cuanto antes, así como capturar requisitos y restricciones sobre el trabajo a realizar.
+Para la siguiente reunión, los expertos en GitHub deben haberse encargado de enlazar el repositorio con el entorno Eclipse #1 y explicarlo a los demás compañeros. Además, todos los integrantes deben analizar a fondo el enunciado de la práctica para buscar posibles dudas que sean de vital importancia, para resolverlas cuanto antes, así como capturar requisitos y restricciones sobre el trabajo a realizar #2.  
+
+
+******************************************************  
+**Captación de errores**  
+Tras la clase con Ismael detectamos algunos fallos en nuestra primera acta como no reflejar la hora de inicio y fin de nuestra reunión, lo cual estará reflejado en las siguientes actas a partir de ahora. 
