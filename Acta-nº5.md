@@ -19,6 +19,9 @@ Tras la sesión de laboratorio de hoy, hemos visto que no hemos seguido la idea 
 
 [Planificación del proyecto](https://pruebasaluuclm-my.sharepoint.com/:x:/g/personal/jaime_sesmero_alu_uclm_es/EY3XSntldHREnVSvCJPM7qAB_69_fwyAKN53QuYusRGMMg?e=FRmBcK)  
 
+[Casos de uso](https://pruebasaluuclm-my.sharepoint.com/:w:/g/personal/kevin_ruedas_alu_uclm_es/EbAFc5Jq5axKhfQJ7Ac1lPwBSOZV6ry3pmrDfxH36wccNw?e=57ISpc)
+
+
 # Detalles sobre la reunión  
 **Para realizar la planificación hemos asumido lo siguiente:**  
 * Las tareas se pueden realizar entre 2 o más personas.  
@@ -41,8 +44,6 @@ Tras la sesión de laboratorio de hoy, hemos visto que no hemos seguido la idea 
 **Durante la reunión:**  
 Los expertos en Maven han realizado los paquetes para cada sistema y los componentes de los dos sistemas (cliente y servidor), después han ayudado al resto del equipo a implementarlo en eclipse y github. El coordinador del proyecto realizará las ramas en el github teniendo 2 ramas main (mainServidor y mainCliente) y las ramas de cada componente que según vayamos efectuándolos de forma paralela iremos haciendo el pull request para que el coordinador haga el merge. 
 Tras esto, hicimos el plan de configuración del proyecto. Como cada caso de uso es un componente, en el plan de configuración desarrollado solo soportará la versión 1.0.0 de cada componente.   
-**********************************************************************  
-INSERTO EL PLAN DE CONFIGURACION  
-**********************************************************************  
+ 
 # Realización de nuevos compromisos  
 Para la siguiente reunión del día 09/11 tendremos que tener hecho la gestión de calidad del proyecto [#26](https://github.com/KevinRuedas183/ISO24-ISO2-C01/issues/26). 
