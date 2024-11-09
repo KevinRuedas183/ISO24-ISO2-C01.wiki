@@ -1,1 +1,0 @@
-[Gestión de calidad](https://pruebasaluuclm-my.sharepoint.com/:w:/g/personal/kevin_ruedas_alu_uclm_es/ERDkCmdt09pDqRtpm_aAvmkBovAyDYTi1qBdh_xjyvHpoQ?e=ynub2M)
