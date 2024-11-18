@@ -9,5 +9,5 @@
 
 | Diagrama de Requisitos | Diagrama de Casos de uso |
 |-----------|-----------|
-|    ![Diagramas](https://github.com/user-attachments/assets/879c1fe5-3a16-4f47-81ba-eb35ed103a25)       |     ![Diagramas](https://github.com/user-attachments/assets/879c1fe5-3a16-4f47-81ba-eb35ed103a25)      |
+|    [![Diagramas](https://github.com/user-attachments/assets/879c1fe5-3a16-4f47-81ba-eb35ed103a25)](https://github.com/KevinRuedas183/ISO24-ISO2-C01/tree/main/doc)       |     [![Diagramas](https://github.com/user-attachments/assets/879c1fe5-3a16-4f47-81ba-eb35ed103a25)](https://github.com/KevinRuedas183/ISO24-ISO2-C01/tree/main/doc)      |
 
