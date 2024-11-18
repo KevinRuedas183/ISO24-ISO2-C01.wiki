@@ -25,5 +25,5 @@ En esta wiki iremos publicando los documentos y las actas de las reuniones refer
 
 | Diagramas | Actas |
 |-----------|-----------|
-| ![carpeta](https://github.com/user-attachments/assets/acf32791-9caa-4e6a-b04f-41e66c05d54b)  | ![acta_sinfondo](https://github.com/user-attachments/assets/202cdcdc-75ef-4168-a98e-d1f80edf3288)    |
+| [![carpeta](https://github.com/user-attachments/assets/acf32791-9caa-4e6a-b04f-41e66c05d54b)](https://github.com/KevinRuedas183/ISO24-ISO2-C01/wiki/Archivos)  | ![acta_sinfondo](https://github.com/user-attachments/assets/202cdcdc-75ef-4168-a98e-d1f80edf3288)    |
 
