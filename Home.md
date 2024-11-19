@@ -7,7 +7,8 @@ En esta wiki iremos publicando los documentos y las actas de las reuniones refer
 > ### COORDINADOR Y SECRETARIO
 | Kevin Ruedas | Jaime Sesmero |
 |-----------|-----------|
-|   |  ![Jaime](https://github.com/user-attachments/assets/7cac858e-cbe8-4b12-a8dd-6fbae4f3bc57)    |
+| ![Kevin](https://github.com/user-attachments/assets/17737bf5-548e-407e-9702-e177b215aadd)
+  |  ![Jaime](https://github.com/user-attachments/assets/7cac858e-cbe8-4b12-a8dd-6fbae4f3bc57)    |
 | Kevin.Ruedas@alu.uclm.es    | Jaime.Sesmero@alu.uclm.es    |
 > ### EXPERTOS EN MAVEN
 | Samuel Rodero | Alejandro Rodríguez |
@@ -26,6 +27,7 @@ En esta wiki iremos publicando los documentos y las actas de las reuniones refer
 | Diagramas | Actas |
 |-----------|-----------|
 | [![carpeta](https://github.com/user-attachments/assets/bab9c64c-1248-4ae4-baa1-db938dc23659)](https://github.com/KevinRuedas183/ISO24-ISO2-C01/wiki/Archivos)  | [![acta_sinfondo](https://github.com/user-attachments/assets/be0a9154-ae19-4a12-85d2-fe23255863ec)](https://github.com/KevinRuedas183/ISO24-ISO2-C01/wiki/Actas)    |
+
 
 
 
