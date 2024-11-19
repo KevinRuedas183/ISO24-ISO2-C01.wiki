@@ -18,13 +18,16 @@ En esta wiki iremos publicando los documentos y las actas de las reuniones refer
 > ### EXPERTOS EN GITHUB
 | Alejandro Rospide | Raúl Santiago |
 |-----------|-----------|
-|     | ![Raúl](https://github.com/user-attachments/assets/d3b72c95-610f-4b3a-989f-74b71ce987bb)   |
+|     | ![Raúl](https://github.com/user-attachments/assets/a8429561-41ba-40d9-a8ae-cfcf9b5caf14)   |
 | Alejandro.rospide@alu.uclm.es    | Raul.Santiago1@alu.uclm.es    |
 
 ## DOCUMENTOS
 
 | Diagramas | Actas |
 |-----------|-----------|
-| [![carpeta](https://github.com/user-attachments/assets/acf32791-9caa-4e6a-b04f-41e66c05d54b)](https://github.com/KevinRuedas183/ISO24-ISO2-C01/wiki/Archivos)  | [![acta_sinfondo](https://github.com/user-attachments/assets/202cdcdc-75ef-4168-a98e-d1f80edf3288)](https://github.com/KevinRuedas183/ISO24-ISO2-C01/wiki/Actas)    |
+| [![carpeta](https://github.com/user-attachments/assets/bab9c64c-1248-4ae4-baa1-db938dc23659)](https://github.com/KevinRuedas183/ISO24-ISO2-C01/wiki/Archivos)  | [![acta_sinfondo](https://github.com/user-attachments/assets/be0a9154-ae19-4a12-85d2-fe23255863ec)](https://github.com/KevinRuedas183/ISO24-ISO2-C01/wiki/Actas)    |
+
+
+
 
 
