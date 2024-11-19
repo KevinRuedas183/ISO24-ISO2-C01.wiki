@@ -7,7 +7,7 @@ En esta wiki iremos publicando los documentos y las actas de las reuniones refer
 > ### COORDINADOR Y SECRETARIO
 | Kevin Ruedas | Jaime Sesmero |
 |-----------|-----------|
-|   |  ![Jaime](https://github.com/SamRo28/PruebasISO/blob/main/Imagen%20de%20WhatsApp%202024-11-19%20a%20las%2009.42.23_05759fd6.jpg)    |
+|   |  ![Jaime](https://github.com/user-attachments/assets/7cac858e-cbe8-4b12-a8dd-6fbae4f3bc57)    |
 | Kevin.Ruedas@alu.uclm.es    | Jaime.Sesmero@alu.uclm.es    |
 > ### EXPERTOS EN MAVEN
 | Samuel Rodero | Alejandro Rodríguez |
@@ -26,4 +26,5 @@ En esta wiki iremos publicando los documentos y las actas de las reuniones refer
 | Diagramas | Actas |
 |-----------|-----------|
 | [![carpeta](https://github.com/user-attachments/assets/acf32791-9caa-4e6a-b04f-41e66c05d54b)](https://github.com/KevinRuedas183/ISO24-ISO2-C01/wiki/Archivos)  | [![acta_sinfondo](https://github.com/user-attachments/assets/202cdcdc-75ef-4168-a98e-d1f80edf3288)](https://github.com/KevinRuedas183/ISO24-ISO2-C01/wiki/Actas)    |
+
 
