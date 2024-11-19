@@ -12,7 +12,7 @@ En esta wiki iremos publicando los documentos y las actas de las reuniones refer
 > ### EXPERTOS EN MAVEN
 | Samuel Rodero | Alejandro Rodríguez |
 |-----------|-----------|
-|     |     |
+|  ![Samuel](https://github.com/user-attachments/assets/63dc9fd7-8cc1-4b3d-b9b9-96b68f4ba173)   |     |
 |Samuel.Rodero@alu.uclm.es    | alejandro.rodriguez38@alu.uclm.es    |
 
 > ### EXPERTOS EN GITHUB
