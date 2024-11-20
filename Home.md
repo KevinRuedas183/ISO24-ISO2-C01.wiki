@@ -1,6 +1,6 @@
 # Bienvenidos a la wiki del grupo C.01!
-![esi_pequeña](https://github.com/user-attachments/assets/a361e06b-8dcf-4fbd-a626-c79bdb930b4a)
-![uclm_pequeña](https://github.com/user-attachments/assets/11e6228a-8caf-49c4-a672-76016517908b)
+![esi_pequeña](https://github.com/user-attachments/assets/ce4d6784-d75d-4e3e-bf23-180e0673ca1f)
+![uclm_pequeña](https://github.com/user-attachments/assets/5d182f24-abc9-4e33-8a5d-42737702e275)
 ## INTRODUCCIÓN
 En esta wiki iremos publicando los documentos y las actas de las reuniones referidas al trabajo de la asignatura de Ingeniería del Software II. La tareas a realizar será hacer una simulación gestión de un proyecto utilizando una metodología de desarrollo específica, en este caso, el Proceso Unificado de Desarrollo (PUD).
 ## INTEGRANTES
@@ -26,7 +26,6 @@ En esta wiki iremos publicando los documentos y las actas de las reuniones refer
 | Diagramas | Actas |
 |-----------|-----------|
 | [![carpeta](https://github.com/user-attachments/assets/bab9c64c-1248-4ae4-baa1-db938dc23659)](https://github.com/KevinRuedas183/ISO24-ISO2-C01/wiki/Archivos)  | [![acta_sinfondo](https://github.com/user-attachments/assets/be0a9154-ae19-4a12-85d2-fe23255863ec)](https://github.com/KevinRuedas183/ISO24-ISO2-C01/wiki/Actas)    |
-
 
 
 
