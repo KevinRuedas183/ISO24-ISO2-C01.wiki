@@ -12,7 +12,7 @@ En esta wiki iremos publicando los documentos y las actas de las reuniones refer
 > ### EXPERTOS EN MAVEN
 | Samuel Rodero | Alejandro Rodríguez |
 |-----------|-----------|
-|  ![Samuel](https://github.com/user-attachments/assets/63dc9fd7-8cc1-4b3d-b9b9-96b68f4ba173)   |     |
+|  ![Samuel](https://github.com/user-attachments/assets/63dc9fd7-8cc1-4b3d-b9b9-96b68f4ba173)   |  ![Alejandro](https://github.com/user-attachments/assets/a2fd49d7-f6a0-41d0-aca8-a4abab40e568)   |
 |Samuel.Rodero@alu.uclm.es    | alejandro.rodriguez38@alu.uclm.es    |
 
 > ### EXPERTOS EN GITHUB
@@ -26,6 +26,7 @@ En esta wiki iremos publicando los documentos y las actas de las reuniones refer
 | Diagramas | Actas |
 |-----------|-----------|
 | [![carpeta](https://github.com/user-attachments/assets/bab9c64c-1248-4ae4-baa1-db938dc23659)](https://github.com/KevinRuedas183/ISO24-ISO2-C01/wiki/Archivos)  | [![acta_sinfondo](https://github.com/user-attachments/assets/be0a9154-ae19-4a12-85d2-fe23255863ec)](https://github.com/KevinRuedas183/ISO24-ISO2-C01/wiki/Actas)    |
+
 
 
 
