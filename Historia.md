@@ -25,6 +25,7 @@ Toda la información sobre esta reunión está contemplada en el [Acta 2](https:
 
 # 19 de octubre de 2024  
 Habiendo finalizado la reunión tenemos el diagrama de requisitos y el diagrama de casos de uso finalizados. Con esto terminado, nos centraremos en hacer la planificación del proyecto.  
+
 Toda la información sobre esta reunión está contemplada en el [Acta 3](https://github.com/KevinRuedas183/ISO24-ISO2-C01/wiki/Acta-n%C2%BA3).  
 
 # 2 de noviembre de 2024  
