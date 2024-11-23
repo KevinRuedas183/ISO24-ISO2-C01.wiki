@@ -34,7 +34,10 @@ En esta wiki iremos publicando los documentos y las actas de las reuniones refer
 |-----------|-----------|
 | [![carpeta](https://github.com/user-attachments/assets/bab9c64c-1248-4ae4-baa1-db938dc23659)](https://github.com/KevinRuedas183/ISO24-ISO2-C01/wiki/Archivos)  | [![acta_sinfondo](https://github.com/user-attachments/assets/be0a9154-ae19-4a12-85d2-fe23255863ec)](https://github.com/KevinRuedas183/ISO24-ISO2-C01/wiki/Actas)    |
 
-
+## REPOSITORIOS TAREA 2  
+| Repositoirio Problema 1 | Repositoirio Problema 2 | Repositoirio Problema 3 |
+|-----------|-----------|-----------|
+| [![Github](https://github.com/user-attachments/assets/fb300b53-f715-41c9-9d45-113b94eed22a)](https://github.com/KevinRuedas183/ISO24-ISO2-C01-PROBLEMA1)          |   [![Github](https://github.com/user-attachments/assets/fb300b53-f715-41c9-9d45-113b94eed22a)](https://github.com/KevinRuedas183/ISO24-ISO2-C01-PROBLEMA2)        |    [![Github](https://github.com/user-attachments/assets/fb300b53-f715-41c9-9d45-113b94eed22a)](https://github.com/KevinRuedas183/ISO24-ISO2-C01-PROBLEMA3)       |
 
 
 
