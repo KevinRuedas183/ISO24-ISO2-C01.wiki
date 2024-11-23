@@ -3,6 +3,9 @@
 ![uclm_pequeña](https://github.com/user-attachments/assets/5d182f24-abc9-4e33-8a5d-42737702e275)
 ## INTRODUCCIÓN
 En esta wiki iremos publicando los documentos y las actas de las reuniones referidas al trabajo de la asignatura de Ingeniería del Software II. La tareas a realizar será hacer una simulación gestión de un proyecto utilizando una metodología de desarrollo específica, en este caso, el Proceso Unificado de Desarrollo (PUD).
+
+## ENLACE A LA HISTORIA  
+[Historia](https://github.com/KevinRuedas183/ISO24-ISO2-C01/wiki/Historia)
 ## INTEGRANTES
 > ### COORDINADOR Y SECRETARIO
 | Kevin Ruedas | Jaime Sesmero |
