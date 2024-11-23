@@ -52,4 +52,9 @@ Toda la información sobre esta reunión está contemplada en el [Acta 6](https:
 # 16 de noviembre de 2024  
 Seguimos en sobrecostes por lo que se está intentando subsanarlos haciendo un extra de trabajo, por el día de hoy hay 8 pull request pendientes de ser aceptados, se prevé terminar lo relativo a los componentes en un máximo de 2 semanas, para poder empezar la Tarea2 que hará hincapié en la realización de pruebas.  
 
-Toda la información sobre esta reunión está contemplada en el [Acta 7](https://github.com/KevinRuedas183/ISO24-ISO2-C01/wiki/Acta-n%C2%BA7).
+Toda la información sobre esta reunión está contemplada en el [Acta 7](https://github.com/KevinRuedas183/ISO24-ISO2-C01/wiki/Acta-n%C2%BA7).  
+
+# 23 de noviembre de 2024  
+Hoy se ha comprobado que como habíamos determinado, están acabados 14 componentes con un pull request y aceptados por el coordinador. No obstante, hemos visto otro error a la hora de implementar estos componentes no tuvimos en cuenta la creación de una interfaz que nos permitiera trabajar en paralelo con las mismas clases, usando métodos que todavía no estuvieran implementados. Se podría solucionar rehaciendo todo el proyecto Maven para incluir esa interfaz y que sea más fácil ir implementando pero debido a que estamos en sobrecostes se ha decidido acabar los componentes que nos quedan y aprender que en futuros proyectos planificar esa interfaz sería muy beneficioso para el resultado final. Además la implementación y las pruebas de los componentes han sido subidas por la misma persona, mientras que normalmente para mejorar esas funciones el que hace la implementación y ek que hace las pruebas son perdonas diferentes, para los 18 componentes que nos quedan sí se tendrá en cuenta esto.  
+
+Toda la información sobre esta reunión está contemplada en el [Acta 8](https://github.com/KevinRuedas183/ISO24-ISO2-C01/wiki/Acta-n%C2%BA8). 
