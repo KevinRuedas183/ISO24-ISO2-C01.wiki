@@ -1,7 +1,7 @@
 # Horario  
-Día 16/11/2024    
+Día 23/11/2024    
 Hora de inicio: 11:00  
-Hora de fin: 19:00  
+Hora de fin: 13:00  
 
 # Asistencia  
 Samuel Rodero Ballesteros  
@@ -28,4 +28,4 @@ La primera pareja hará la implementación del código del problema 1, generará
 Hoy el coordinador creará un repositorio por cada problema y a lo largo del día habrá enlaces en el README que te lleven a cada uno de ellos.  
 
 # Realización de nuevos compromisos    
-Nuestro proyecto sigue estando en sobrecostes conforme a lo que se esperaba en nuestra planificación por lo que para intentar minimizarlos en la próxima semana tendrán que estar hechos los componentes y finalizada todas las tareas relativas a la Tarea 1 del proyecto, pudiendo todos los participantes centrarnos en la Tarea 2 que se espera finalizarla el 20 de diciembre.  
+Nuestro proyecto sigue estando en sobrecostes conforme a lo que se esperaba con respecto a nuestra planificación, por lo que para intentar minimizarlos en la próxima semana tendrán que estar hechos los componentes y finalizadas todas las tareas relativas a la Tarea 1 del proyecto, pudiendo todos los participantes centrarnos en la Tarea 2, que se espera entregarla el 20 de diciembre.  
