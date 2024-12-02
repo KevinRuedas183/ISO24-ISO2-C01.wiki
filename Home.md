@@ -7,8 +7,8 @@ En esta wiki iremos publicando los documentos y las actas de las reuniones refer
 ## HISTORIA  
 📔[Enlace a la Historia](https://github.com/KevinRuedas183/ISO24-ISO2-C01/wiki/Historia)  
 
-## Autoevaluación  
-✍️ [Autoevaluación del Proyecto](https://github.com/KevinRuedas183/ISO24-ISO2-C01/wiki/Autoevaluaci%C3%B3n)
+## Autocríticas  
+✍️ [Autocríticas del Proyecto](https://github.com/KevinRuedas183/ISO24-ISO2-C01/wiki/Autocr%C3%ADticas)
  
 ## INTEGRANTES
 > ### COORDINADOR Y SECRETARIO
