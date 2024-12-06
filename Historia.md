@@ -63,4 +63,9 @@ Toda la información sobre esta reunión está contemplada en el [Acta 8](https:
 # 30 de noviembre de 2024   
 Seguimos en sobrecostes puesto que todavía no se han terminado los componentes que estaban planificados para hoy pero se espera que esto se alargue tan solo un par de días. Además, se ha hecho visible un problema de comunicación que pasó durante esta semana: el coordinador aceptó un pull request de los componentes 8, 9 y 10, sin que la parte de los test estuviera realizada. Esto se solucionará haciendo un pull request con la parte del testing hecha a la rama de esos componenetes y se volverá a hacer un pull request a la rama main. No obstante, para los componentes que quedan si se tendrá en cuenta hacer el pull request cuando esté finalizado tanto la parte del componente como la del testing.  
 
-Toda la información sobre esta reunión está contemplada en el [Acta 9](https://github.com/KevinRuedas183/ISO24-ISO2-C01/wiki/Acta-n%C2%BA9).
+Toda la información sobre esta reunión está contemplada en el [Acta 9](https://github.com/KevinRuedas183/ISO24-ISO2-C01/wiki/Acta-n%C2%BA9).  
+
+# 6 de diciembre de 2024  
+En la reunión de hoy hemos podido dar por finalizados la realización de todos los componentes como se habló en la reunión anterior. También hemos estado mirando como estaban hechos los códigos de la parte 2 del proyecto que se han estado implementando por tareas, en el que se ha visto errores dentro de las métodos que de no solucionar sería más difícil hacer las pruebas, por eso, hemos quedado en solucionarlo antes de que termine el fin de semana. Además se ha quedado en tener hechas las pruebas para la próxima reunión.  
+
+Toda la información sobre esta reunión está contemplada en el [Acta 10](https://github.com/KevinRuedas183/ISO24-ISO2-C01/wiki/Acta-n%C2%BA10).    
