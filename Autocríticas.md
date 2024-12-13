@@ -2,7 +2,7 @@
 En este apartado de la wiki se escribirá nuestra opinión sobre este proyecto, viendo lo que hemos aprendido, lo que nos ha gustado, lo que no y lo que mejoraríamos.  
 
 ## Autocrítica del grupo  
-...
+A la hora del trabajo en grupo han habido algunos problemas recurrentes que han tenido que ser solucionados durante los 3 meses de trabajo, como los problemas de comunicación 
 
 ## Kevin Ruedas Villanueva (Coordinador)
 Me ha gustado mucho la asignatura aunque creo que el laboratorio, al menos desde mi punto de vista, estaba muy caóticamente organizado, aunque entiendo que es la intención que tiene el profesorado para acostumbrarnos a un entorno caótico del mundo real.  
