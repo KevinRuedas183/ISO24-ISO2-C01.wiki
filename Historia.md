@@ -68,4 +68,10 @@ Toda la información sobre esta reunión está contemplada en el [Acta 9](https:
 # 6 de diciembre de 2024  
 En la reunión de hoy hemos podido dar por finalizados la realización de todos los componentes como se habló en la reunión anterior. También hemos estado mirando como estaban hechos los códigos de la parte 2 del proyecto que se han estado implementando por tareas, en el que se ha visto errores dentro de las métodos que de no solucionar sería más difícil hacer las pruebas, por eso, hemos quedado en solucionarlo antes de que termine el fin de semana. Además se ha quedado en tener hecho el diseño de pruebas para la próxima reunión.  
 
-Toda la información sobre esta reunión está contemplada en el [Acta 10](https://github.com/KevinRuedas183/ISO24-ISO2-C01/wiki/Acta-n%C2%BA10).    
+Toda la información sobre esta reunión está contemplada en el [Acta 10](https://github.com/KevinRuedas183/ISO24-ISO2-C01/wiki/Acta-n%C2%BA10).   
+
+# 13 de diciembre de 2024  
+En la reunión de hoy se han explicado las últimas tareas que tenemos que hacer relativas a la práctica 2 de pruebas. Tras examinar que los códigos y la creación de casos de pruebas ya están hechos, hemos estudiado como tenemos que hacer la función de JUnit teniendo en cuenta que tenemos que tener examinado un 75% del código. Tras esto se ha quedado en tenerlo terminado durante la siguiente semana y dar por finalizado el proyecto.
+Se espera que esta sea la última reunión que tengamos ya que tener otra significaría que ha habido alguna complicación a la hora de realizar las pruebas y podría dificultar la entrega planificada para el día 20 de diciembre.  
+
+Toda la información sobre esta reunión está contemplada en el [Acta 11](https://github.com/KevinRuedas183/ISO24-ISO2-C01/wiki/Acta-n%C2%BA11).   
