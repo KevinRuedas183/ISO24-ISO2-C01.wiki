@@ -22,4 +22,4 @@ Haciendo las pruebas hemos comprobado algunas particularidades que hacen que el 
 3. Se tuvo que cambiar el package, por algún motivo tenia uno diferente a todos los proyectos creados previamente con maven.
 4. El código, en parte por los elevados números de return, complico mucho la implementación, también repercutiendo en la calidad y mantenibilidad. Además hay modularización con poco sentido, por ejemplo se han puesto muchas condiciones, fuera de un método, cuando perfectamente se podría haber puesto en el mismo, esto de nuevo con los return complicó innecesariamente las pruebas.
 
-En definitiva, código innecesariamente largo y mal estructurado, lo que dificulta y hace muy tedioso la implementación de pruebas.
+En definitiva, código innecesariamente largo y mal estructurado, lo que dificulta y hace muy tedioso la implementación de pruebas, aun así hemos conseguido tener un 80% de cobertura en el código.
