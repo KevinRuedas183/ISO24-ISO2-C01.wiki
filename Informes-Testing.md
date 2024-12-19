@@ -17,6 +17,6 @@ Haciendo las pruebas hemos comprobado algunas particularidades que hacen que el 
 1. Todas las decisiones del método recomendacionActividad en la clase RecomendadorActividades se resuelven todas con un return, eso hace que tengamos muy poca cobertura en ese método.  
 2. La mayoría de los métodos en este código eran private en vez de public, hemos tenido que solucionar eso porque si no era imposible hacer pruebas sobre esos métodos auxiliares.
 3. Se tuvo que cambiar el package, por algún motivo tenia uno diferente a todos los proyectos creados previamente con maven.
-4. El código, en parte por los elevados números de return, complico mucho la implementación, también repercutiendo en la calidad y mantenibilidad. Además hay modularización con poco sentido, por ejemplo se se han puesto muchas condiciones, fuera de un método, cuando perfectamente se podría haber puesto en el mismo, esto de nuevo con los return complico innecesariamente las pruebas.
+4. El código, en parte por los elevados números de return, complico mucho la implementación, también repercutiendo en la calidad y mantenibilidad. Además hay modularización con poco sentido, por ejemplo se han puesto muchas condiciones, fuera de un método, cuando perfectamente se podría haber puesto en el mismo, esto de nuevo con los return complicó innecesariamente las pruebas.
 
 En definitiva, código innecesariamente largo y mal estructurado, lo que dificulta y hace muy tedioso la implementación de pruebas.
