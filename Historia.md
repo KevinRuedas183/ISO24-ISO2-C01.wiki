@@ -79,3 +79,18 @@ En la reunión de hoy se han explicado las últimas tareas que tenemos que hacer
 Se espera que esta sea la última reunión que tengamos ya que tener otra significaría que ha habido alguna complicación a la hora de realizar las pruebas y podría dificultar la entrega planificada para el día 20 de diciembre.  
 
 Toda la información sobre esta reunión está contemplada en el [Acta 11](https://github.com/KevinRuedas183/ISO24-ISO2-C01/wiki/Acta-n%C2%BA11).   
+
+# 19 de diciembre de 2024  
+Hoy hemos dado por terminado el proyecto de ISO. En el día de hoy se han estado terminando las tareas referidas a la implementación de los casos de pruebas, así como los informes de Jacoco y Surefire.  
+
+Toda la información referida a los informes testing está recogida en [Informes Testing](https://github.com/KevinRuedas183/ISO24-ISO2-C01/wiki/Informes-Testing)  
+
+
+Los informes de Surefire y Jacoco de cada problema pueden ser accedidos en sus respectivos repositorios desde los siguientes enlaces:  
+
+ℹ️[Informes Problema 1]()  
+
+ℹ️[Informes Problema 2]()  
+
+ℹ️[Informes Problema 3]()  
+  
