@@ -88,7 +88,7 @@ Toda la información referida a los informes testing está recogida en [Informes
 
 Los informes de Surefire y Jacoco de cada problema pueden ser accedidos en sus respectivos repositorios desde los siguientes enlaces:  
 
-ℹ️[Informes Problema 1]()  
+ℹ️[Informes Problema 1](https://github.com/KevinRuedas183/ISO2-2024-C01-Testing-P1/tree/Pruebas/Informes%20Testing)  
 
 ℹ️[Informes Problema 2](https://github.com/KevinRuedas183/ISO2-2024-C01-Testing-P2/tree/pruebas/Informes_Surefire_Jacoco)  
 
