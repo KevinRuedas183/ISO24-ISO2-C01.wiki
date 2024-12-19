@@ -2,7 +2,7 @@
 En esta página se explicará la filosofía seguida al implementar las pruebas de cada problemas, así como un resumen de la selección de casos de prueba y la definición de los valores prueba.
 
 ## Problema 1  
-[Enlace a Informe Surfire y Jacoco](https://github.com/KevinRuedas183/ISO2-2024-C01-Testing-P1/tree/Pruebas/Informes%20Testing)  
+[Enlace a Informe Surefire y Jacoco](https://github.com/KevinRuedas183/ISO2-2024-C01-Testing-P1/tree/Pruebas/Informes%20Testing)  
 Para la implementación de los casos de prueba de este problema nos basamos en el diseño que realizaron nuestros compañeros anteriormente. El diseño constaba de casos de prueba para los 3 métodos más importantes de la clase, no obstante, para poder llegar a la cobertura solicitada tuvimos que agregar unos cuantos casos de prueba extra para comprobar a fondo algunos métodos. Estos métodos son:
 1. set_nivel: Este método salta una excepción cuándo el nivel no existe, para ello hemos utilizado como atributo al set "ESO", ya que es una titulación que no está agregada y debería saltar la excepción.
 2. compruebaString: Este método al igual que el anterior, nos falta comprobar si funcionaba con una cadena vacía, por ello hemos utilizado el atributo "" y el "\n" en pruebas distintas ya que saltan excepciones distintas.
@@ -12,14 +12,14 @@ Para la implementación de los casos de prueba de este problema nos basamos en e
 Teniendo todo esto en cuenta a parte del código muerto del método set_Fecha_nacimiento, el código ha pasado todas las pruebas y no ha sido necesario realizar cualquier modificación. Debido a esto y a la clase Main, no hemos alcanzado en total más del 76,7% de cobertura, no obstante, en la clase dónde se realizan todos lo métodos que testeamos alcanzamos el 96,6% de cobertura.
 
 ## Problema 2  
-[Enlace a Informe Surfire y Jacoco](https://github.com/KevinRuedas183/ISO2-2024-C01-Testing-P2/tree/pruebas/Informes_Surefire_Jacoco)  
+[Enlace a Informe Surefire y Jacoco](https://github.com/KevinRuedas183/ISO2-2024-C01-Testing-P2/tree/pruebas/Informes_Surefire_Jacoco)  
 La implementación de los casos de prueba del problema 2 la hemos realizado fijándonos, esencialmente, en lo establecido previamente en el archivo de diseño de pruebas generado por la pareja correspondiente. En concreto, hemos seleccionado las pruebas respectivas al MC/DC. Algunas partes del código se quedaban sin pruebas debido a lo que presuponemos que fueron errores en el diseño, así que decidimos realizar algunas modificaciones ligeras para abarcar todo el código posible, sin desviarnos mucho del diseño original.  
 En cuanto a la calidad del código, es altamente testeable, facilitándonos así mucho la implementación de las pruebas. No había ningún error y todo seguía una lógica sencilla de entender, así que no tuvimos que "arreglar" ninguna sección del código.  
 El único test con fallos es el de "testEdadNegativa", que lanza una excepción desconocida.  
 Alcanzamos un porcentaje de cobertura del 100%, por lo que podemos afirmar que el diseño de pruebas con respecto al código fue muy sólido.
 
 ## Problema 3  
-[Enlace a Informe Surfire y Jacoco](https://github.com/KevinRuedas183/ISO2-2024-C01-Testing-P3/tree/pruebas/Informes_Testing)  
+[Enlace a Informe Surefire y Jacoco](https://github.com/KevinRuedas183/ISO2-2024-C01-Testing-P3/tree/pruebas/Informes_Testing)  
 Para realizar la implementación del problema 3 hemos seguido los casos de prueba que se realizaron anteriormente y están subidos en la carpeta doc del repositorio. 
 Se han tenido en cuenta para verificar el usuario que para que sea incorrecto las variables Sano, Covid superdado, Cartilla de vacunación tienen que estar a false y para que sea correcto esas variables deberán estar a true. De la misma forma hemos hecho las demás pruebas siguiendo el documento.
 
