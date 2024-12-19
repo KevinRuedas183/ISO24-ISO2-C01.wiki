@@ -10,7 +10,7 @@ El 4 de octubre comenzamos este trabajo de la asignatura Ingeniería del Softwar
 
 
 
-## 🚨 **Todos los documentos mencionados en la historia están referenciado en [Archivos](https://github.com/KevinRuedas183/ISO24-ISO2-C01/wiki/Archivos)** 🚨
+## 🚨 **Todos los documentos mencionados en la historia están referenciados en [Archivos](https://github.com/KevinRuedas183/ISO24-ISO2-C01/wiki/Archivos)** 🚨
 
 # 6 de octubre de 2024  
 Hoy hemos tenido la primera reunión en la que nos hemos podido conocer y repartir los roles que seguiremos en el trabajo para poder abarcar todos los temas, quedándose de esta forma:  
