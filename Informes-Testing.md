@@ -7,7 +7,10 @@ Para la implementación de los casos de prueba de este problema nos basamos en e
 2. compruebaString: Este método al igual que el anterior, nos falta comprobar si funcionaba con una cadena vacía, por ello hemos utilizado el atributo "".
 
 ## Problema 2  
-La implementación de los casos de prueba del problema 2 la hemos realizado fijándonos, esencialmente, en lo establecido previamente en el archivo de diseño de pruebas generado por la pareja correspondiente.
+La implementación de los casos de prueba del problema 2 la hemos realizado fijándonos, esencialmente, en lo establecido previamente en el archivo de diseño de pruebas generado por la pareja correspondiente. En concreto, hemos seleccionado las pruebas respectivas al MC/DC. Algunas partes del código se quedaban sin pruebas debido a lo que presuponemos que fueron errores en el diseño, así que decidimos realizar algunas modificaciones ligeras para abarcar todo el código posible, sin desviarnos mucho del diseño original.  
+En cuanto a la calidad del código, es altamente testeable, facilitándonos así mucho la implementación de las pruebas. No había ningún error y todo seguía una lógica sencilla de entender, así que no tuvimos que "arreglar" ninguna sección del código.  
+El único test con fallos es el de "testEdadNegativa", que lanza una excepción desconocida.  
+Alcanzamos un porcentaje de cobertura del 100%, por lo que podemos afirmar que el diseño de pruebas con respecto al código fue muy sólido.
 
 ## Problema 3  
 Para realizar la implementación del problema 3 hemos seguido los casos de prueba que se realizaron anteriormente y están subidos en la carpeta doc del repositorio. 
