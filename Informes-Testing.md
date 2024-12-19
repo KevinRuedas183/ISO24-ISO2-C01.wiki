@@ -2,6 +2,9 @@
 En esta página se explicará la filosofía seguida al implementar las pruebas de cada problemas, así como un resumen de la selección de casos de prueba y la definición de los valores prueba.
 
 ## Problema 1  
+Para la implementación de los casos de prueba de este problema nos basamos en el diseño que realizaron nuestros compañeros anteriormente. El diseño constaba de casos de prueba para los 3 métodos más importantes de la clase, no obstante, para poder llegar a la cobertura solicitada tuvimos que agregar unos cuantos casos de prueba extra para comprobar a fondo algunos métodos. Estos métodos son:
+1. set_nivel: Este método salta una excepción cuándo el nivel no existe, para ello hemos utilizado como atributo al set "ESO", ya que es una titulación que no está agregada y debería saltar la excepción.
+2. compruebaString: Este método al igual que el anterior, nos falta comprobar si funcionaba con una cadena vacía, por ello hemos utilizado el atributo "".
 
 ## Problema 2  
 
