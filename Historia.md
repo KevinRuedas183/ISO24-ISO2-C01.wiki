@@ -92,5 +92,5 @@ Los informes de Surefire y Jacoco de cada problema pueden ser accedidos en sus r
 
 ℹ️[Informes Problema 2](https://github.com/KevinRuedas183/ISO2-2024-C01-Testing-P2/tree/pruebas/Informes_Surefire_Jacoco)  
 
-ℹ️[Informes Problema 3]()  
+ℹ️[Informes Problema 3](https://github.com/KevinRuedas183/ISO2-2024-C01-Testing-P3/tree/pruebas/Informes_Testing)  
   
