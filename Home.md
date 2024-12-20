@@ -2,7 +2,7 @@
 ![esi_pequeña](https://github.com/user-attachments/assets/ce4d6784-d75d-4e3e-bf23-180e0673ca1f)
 ![uclm_pequeña](https://github.com/user-attachments/assets/5d182f24-abc9-4e33-8a5d-42737702e275)
 ## INTRODUCCIÓN
-En esta wiki iremos publicando los documentos y las actas de las reuniones referidas al trabajo de la asignatura de Ingeniería del Software II. La tareas a realizar será hacer una simulación gestión de un proyecto utilizando una metodología de desarrollo específica, en este caso, el Proceso Unificado de Desarrollo (PUD).
+En esta wiki iremos publicando los documentos y las actas de las reuniones referidas al trabajo de la asignatura de Ingeniería del Software II. Las tareas a realizar serán hacer una simulación gestión de un proyecto utilizando una metodología de desarrollo específica, en este caso, el Proceso Unificado de Desarrollo (PUD), y realizar testing del código referente a 3 problemas, para los cuales habilitamos 3 reposositorios independientes.
 
 ## HISTORIA  
 📔[Enlace a la Historia](https://github.com/KevinRuedas183/ISO24-ISO2-C01/wiki/Historia)  
