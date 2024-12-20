@@ -33,7 +33,7 @@ Habiendo finalizado la reunión tenemos el diagrama de requisitos y el diagrama 
 Toda la información sobre esta reunión está contemplada en el [Acta 3](https://github.com/KevinRuedas183/ISO24-ISO2-C01/wiki/Acta-n%C2%BA3).  
 
 # 2 de noviembre de 2024  
-Durante estos días hemos tenido que lidiar con los primeros problemas que nos han surgido, tanto de otros trabajos del curso y exámenes, como de no saber enfocar de la manera correcta el trabajo. Una vez resueltas las dudas que tuvimos dimos por finalizada la planificación del proyecto.  
+Durante estos días hemos tenido que lidiar con los primeros problemas que nos han surgido, tanto de otros trabajos del curso y exámenes, como de no saber enfocar de la manera correcta el trabajo. Una vez resueltas las dudas que tuvimos dimos por finalizada la planificación del proyecto. La planificación puede verse reflejada en el documento correspondiente al PUD, así como en el Excel adjuntado en esta misma wiki (que contiene aún más información relativa al paso de las semanas del proyecto).  
 Debido a estos inconvenientes temporales hemos acordado centrarnos más en el trabajo durante unos días para remontar los sobrecostes en los que nos encontramos, empezando por ir elaborando el Plan de Configuración mientras los expertos en Maven empiezan a preparar lo relativo a Maven del trabajo.  
 
 Toda la información sobre esta reunión está contemplada en el [Acta 4](https://github.com/KevinRuedas183/ISO24-ISO2-C01/wiki/Acta-n%C2%BA4).  
