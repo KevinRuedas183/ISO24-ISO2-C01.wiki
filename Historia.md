@@ -41,7 +41,7 @@ Toda la información sobre esta reunión está contemplada en el [Acta 4](https:
 # 7 de noviembre de 2024  
 En estos pocos días con respecto a la reunión anterior, hemos afrontado nuevos problemas sobre la realización del proyecto:  
 * La planificación realizada tiene una fecha de finalización de mediados de enero, fecha en la que si termináramos recibiríamos unas penalizaciones enormes en la nota: **para solucionarlo**, hemos decidido editar las horas de trabajo para conseguir que ahora la fecha de finalización sea el 16 de diciembre.  
-* Desde el inicio del trabajo hemos subido los documentos como commits, lo cual se nos ha informado que no es adecuado, **para solucionarlo** desde ahora hay una pestaña en la wiki en la que se encuentran enlaces a esos documentos y también habrá un enlace en la wiki que de por terminado cada documento.  
+* Desde el inicio del trabajo hemos subido los documentos como commits, lo cual se nos ha informado que no es adecuado, **para solucionarlo** desde ahora hay una pestaña en la wiki en la que se encuentran enlaces a esos documentos.  
 * No habíamos tenido en cuenta un punto importante del trabajo como es que es un sistema cliente-servidor, **para solucionarlo** se han editado los documentos para hacer mención a esto y poder planificar en base a ello.  
 
 Toda la información sobre esta reunión está contemplada en el [Acta 5](https://github.com/KevinRuedas183/ISO24-ISO2-C01/wiki/Acta-n%C2%BA5).   
